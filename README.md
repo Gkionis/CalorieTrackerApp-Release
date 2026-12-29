@@ -1,0 +1,45 @@
+# Calorie Tracker
+
+A simple, free calorie and macro tracker for Windows. No account, no ads, no internet needed: everything you enter stays on your PC.
+
+## [Download the latest version](../../releases/latest)
+
+![The Day tab, with the day's totals, the food list and the logged entries](screenshots/day.png)
+
+## What it does
+
+- **Log your day.** Pick a saved food, enter the amount, and see calories, protein, fat and carbs add up.
+- **Your own foods.** Per 100 g, per 100 mL or per item (a slice, a burger, an egg), sorted into your own categories.
+- **Weekly balance.** Enter the calories you burn in a week and see your surplus or deficit.
+- **Protein goal.** Set a daily goal and a minimum, and see how you did in a colour-coded calendar.
+- **Most logged foods** by month, by year or of all time.
+- **Your look.** Light, dim or dark, with 14 theme colours.
+- **Three languages.** English, Français, Ελληνικά.
+
+| Protein goal | Weekly balance | Foods |
+|---|---|---|
+| ![Calendar with days above, near and below the protein goal](screenshots/protein.png) | ![Chart of weekly surplus and deficit](screenshots/weekly.png) | ![List of saved foods with a form to edit them](screenshots/foods.png) |
+
+## Install
+
+You need 64-bit Windows 10 or 11. There is nothing else to install.
+
+1. Download the zip from the [latest release](../../releases/latest), under **Assets**. Ignore "Source code": it only contains this page.
+2. Extract the **whole** zip to a folder, such as Documents.
+3. Start **Calorie Tracker.exe** and add your first food in the **Foods** tab.
+
+**Windows may warn you the first time**, because the app isn't signed by a registered publisher. If you trust it, choose **More info**, then **Run anyway**.
+
+## Your data
+
+- Everything is saved on your PC, in `%LOCALAPPDATA%\Calorie Tracker`. The app never sends it anywhere. It isn't encrypted.
+- **Back up or move to another PC:** use **Export data** and **Import data** in the Settings tab.
+- **Open it in Excel:** use **Export As CSV**.
+- **Update:** replace the app's folder with the new version. Your data stays.
+- **Remove:** use **Clear all data** in the Settings tab, then delete the app's folder.
+
+## Good to know
+
+The app does the sums for the numbers you enter. It doesn't give medical or dietary advice.
+
+© 2026 Kharnifex. All rights reserved. Free for personal use, see [LICENSE.txt](LICENSE.txt). The download includes Python, which has its own licence.

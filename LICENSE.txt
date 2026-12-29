@@ -1,0 +1,9 @@
+﻿Calorie Tracker
+© 2026 Kharnifex. All rights reserved.
+
+The app is free for personal use. Please don't modify it or sell it without permission.
+It comes without any warranty: you use it at your own risk.
+
+This notice covers the app itself. The zip for sharing also contains Python and the libraries that
+come with it, in the folder "runtime". Those belong to their own authors and have their own licences,
+see runtime\LICENSE.txt.
