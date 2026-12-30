@@ -8,17 +8,20 @@ A simple, free calorie and macro tracker for Windows. No account, no ads, no int
 
 ## What it does
 
-- **Log your day.** Pick a saved food, enter the amount, and see calories, protein, fat and carbs add up.
+- **Log your day.** Pick a saved food, enter the amount, and see calories, protein, fat and carbs add up. Log something twice and the amounts are added together.
 - **Your own foods.** Per 100 g, per 100 mL or per item (a slice, a burger, an egg), sorted into your own categories.
+- **Analysis.** See which foods or categories your calories and protein come from, with a pie chart, for a week, month, year or all time.
 - **Weekly balance.** Enter the calories you burn in a week and see your surplus or deficit.
 - **Protein goal.** Set a daily goal and a minimum, and see how you did in a colour-coded calendar.
-- **Most logged foods** by month, by year or of all time.
+- **Most logged foods** by week, month or year, or of all time.
 - **Your look.** Light, dim or dark, with 14 theme colours.
 - **Three languages.** English, Français, Ελληνικά.
 
-| Protein goal | Weekly balance | Foods |
-|---|---|---|
-| ![Calendar with days above, near and below the protein goal](screenshots/protein.png) | ![Chart of weekly surplus and deficit](screenshots/weekly.png) | ![List of saved foods with a form to edit them](screenshots/foods.png) |
+| Analysis | Protein goal |
+|---|---|
+| ![Pie chart and list of the foods that the calories come from](screenshots/analysis.png) | ![Calendar with days above, near and below the protein goal](screenshots/protein.png) |
+| **Weekly balance** | **Foods** |
+| ![Chart of weekly surplus and deficit](screenshots/weekly.png) | ![List of saved foods with a form to edit them](screenshots/foods.png) |
 
 ## Install
 
@@ -34,8 +37,10 @@ You need 64-bit Windows 10 or 11. There is nothing else to install.
 
 - Everything is saved on your PC, in `%LOCALAPPDATA%\Calorie Tracker`. The app never sends it anywhere. It isn't encrypted.
 - **Back up or move to another PC:** use **Export data** and **Import data** in the Settings tab.
+- **Share your food list:** use **Export foods**. Importing that file adds the foods to someone's list and leaves their log alone. Both of you need V1.2 or newer.
 - **Open it in Excel:** use **Export As CSV**.
 - **Update:** replace the app's folder with the new version. Your data stays.
+- **Start over:** use **Clear log** in the Settings tab. Your foods, goals and settings stay.
 - **Remove:** use **Clear all data** in the Settings tab, then delete the app's folder.
 
 ## Good to know
